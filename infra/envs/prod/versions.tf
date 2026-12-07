@@ -4,7 +4,7 @@ terraform {
   required_providers {
     aws = {
       source  = "hashicorp/aws"
-      version = "6.73.0"
+      version = "6.74.0"
     }
     # Used inside terraform-aws-modules/eks; pinned here so upgrades are deliberate.
     tls = {
